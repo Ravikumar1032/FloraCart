@@ -43,7 +43,7 @@ FloraCart is a modern e-commerce platform for selling flowers and floral arrange
 
 1. Clone the repository
 ```bash
-git clone https://github.com/Vanamu-Sumalatha/FloraCart.git
+git clone https://github.com/ravikumar1032/FloraCart.git
 ```
 
 2. Install dependencies
